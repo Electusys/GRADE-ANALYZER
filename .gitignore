@@ -1,0 +1,23 @@
+# Gizli bilgiler
+.env
+*.pem
+*.key
+
+# Doküman / PDF (yerel; GitHub'a yüklenmez)
+DOKUMAN.md
+DOKUMAN.pdf
+export_pdf.py
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env.local
+
+# Sistem
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
